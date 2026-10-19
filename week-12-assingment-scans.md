@@ -1,9 +1,8 @@
-| Option / Flag | Description / Function |
+| Option / Flag | What it does |
 | --- | --- |
-| `nmap` | The core network exploration and security auditing tool command. |
-| `-sV` | **Service Version Detection:** Probes open ports to determine what application and version are running. |
-| `-zV` | **Service Probe Option:** Additional scanning/version probe parameter specified in your lab profile. |
-| `-T4` | **Aggressive Timing Template:** Speeds up the scan by increasing parallelism and reducing timeout wait times. |
-| `-O` | **OS Detection:** Enables remote operating system and stack fingerprinting. |
-| `-F` | **Fast Scan Mode:** Restricts port scanning to the top 100 most common ports. |
-| `--version-light` | **Light Version Intensity:** Limits version detection probes to level 2 for faster execution. |
+| `nmap` | The main command to run the network scanner. |
+| `-sV` | Probes open ports to figure out what software and version are running. |
+| `-T4` | Uses an aggressive timing template to speed up the scan. |
+| `-O` | Attempts to figure out the operating system of the target. |
+| `-F` | Fast mode—only scans the top 100 ports instead of the default 1,000. |
+| `--version-light` | Speeds up version checks by using fewer intensity probes. |
